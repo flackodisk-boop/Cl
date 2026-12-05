@@ -4,10 +4,7 @@
   "private": true,
   "description": "cl : réseau social minimaliste avec Firebase",
   "scripts": {
-    "dev": "npx serve .",
-    "start": "npx serve ."
-  },
-  "engines": {
-    "node": "20.x"
+    "dev": "npx serve Docs",
+    "start": "npx serve Docs"
   }
 }
