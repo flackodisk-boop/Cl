@@ -1,0 +1,13 @@
+{
+  "name": "cl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "cl : réseau social minimaliste avec Firebase",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}

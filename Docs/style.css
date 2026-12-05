@@ -1,0 +1,32 @@
+:root{--bg:#0f1b2d;--card:#172640;--line:#243656;--text:#eaf0fb;--mute:#8fa1c0;--acc:#5ef2c1;--acc-ink:#05241b;--err:#ff7a7a}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{margin:0;font-weight:800;font-size:2rem;letter-spacing:-.06em;color:var(--acc)}
+#who{display:flex;align-items:center;gap:12px}
+main{max-width:600px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px;display:flex;flex-direction:column;gap:10px}
+h2{margin:0}
+input,textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit}
+textarea{min-height:84px;resize:vertical}
+input:focus,textarea:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button{cursor:pointer;border:0;border-radius:10px;padding:10px 16px;font:600 1rem inherit;font-family:inherit;background:var(--acc);color:var(--acc-ink)}
+button.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+button.link{background:none;color:var(--mute);padding:4px;text-decoration:underline}
+.err{color:var(--err);margin:0;min-height:1.2em;font-size:.9rem}
+.muted{color:var(--mute);text-align:center}
+.post header{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.post b{font-weight:600}
+.post time{color:var(--mute);font-size:.8rem}
+.post p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.post img{max-width:100%;border-radius:10px;border:1px solid var(--line)}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.actions button{padding:6px 12px;font-size:.9rem;background:transparent;color:var(--mute);border:1px solid var(--line)}
+.actions button.on{color:var(--acc);border-color:var(--acc)}
+.comments{display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:8px}
+.comments div{font-size:.92rem}
+.comments b{margin-right:6px}
+.cform{display:flex;gap:8px}
+.cform input{flex:1}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
